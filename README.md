@@ -179,3 +179,7 @@ node scripts/test.mjs
 تأليف المشروع ونسبته: **Aly Hussein Zopair (علي حسين زبير ALY HUSSEIN ZOPAIR)**.
 
 هذا الإقرار لا يُعد ترخيصًا لإعادة الاستخدام. لا يوجد ملف LICENSE للمشروع حاليًا. إجراءات GitHub والأصول والخدمات الخارجية المشار إليها في [SOURCES.md](SOURCES.md) تحتفظ بتراخيصها وشروطها الأصلية.
+
+---
+
+**Ownership certificate:** [ZOP-2026-021](https://zopair.github.io/product-ownership/certificate.html?no=ZOP-2026-021) — this work is recorded in the public ownership register at <https://zopair.github.io/product-ownership/>.
